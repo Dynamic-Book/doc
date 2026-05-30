@@ -107,7 +107,6 @@ Timeline title: 'Major Battles of Alexander the Great' ::
 	color: Color yellow;
 	view
 ```
-The resulting timeline:
 
 The user can learn simple programming assisted by an AI. Of course,
 the suggested historical data should be double-checked and the script
@@ -129,10 +128,10 @@ A DKM has several characteristics and meets some requirements:
   view is then modified accordingly. This is done by invoking
   the DKM script editor.
 
-* A DKM view can be annotated! Here, a text editor DKM was
-  annotated with a pen and a highlighter. The handwritten annotations
-  are attached to the view, moving and rotating with it. When the
-  document is scaled, the annotations scale accordingly.
+* A DKM view can be annotated! Above, a text editor DKM was annotated
+  with a pen and a highlighter. The handwritten annotations are
+  attached to the view. When the document is scaled, the annotations
+  scale accordingly.
 
 * A DKM instance can be saved in the user's DKM library for later
   reuse.
