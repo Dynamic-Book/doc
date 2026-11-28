@@ -16,7 +16,7 @@ the example. This is more dynamic than a formula. It is re-
 ally fun to see a few lines of code generating little surprises
 on the screen. Another advantage would be that you don’t
 have to calculate the numbers yourself – the computer does
-a faster and better job of “fiddling variables”.
+a faster and better job of “fiddling variables”." (Takashi Yamamiya, Alessandro Warth, Ted Kaehler, _Active Essays on the Web_, 2009)
 
 # Reality of the classroom
 
